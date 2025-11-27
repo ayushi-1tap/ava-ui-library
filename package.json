@@ -4,8 +4,9 @@
   "main": "src/index.js",
   "module": "src/index.js",
   "type": "module",
-  "peerDependencies": {
-    "react": "^18.0.0",
-    "react-dom": "^18.0.0"
-  }
+"peerDependencies": {
+  "react": ">=18.0.0 <21.0.0",
+  "react-dom": ">=18.0.0 <21.0.0"
+}
+
 }
